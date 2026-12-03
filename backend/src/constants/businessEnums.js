@@ -1,0 +1,101 @@
+export const PRODUCT_STATUSES = Object.freeze(["ACTIVE", "ARCHIVED"]);
+
+export const ORDER_STATUSES = Object.freeze([
+  "PENDING",
+  "CONFIRMED",
+  "PROCESSING",
+  "SHIPPED",
+  "DELIVERED",
+  "CANCELLED",
+]);
+
+export const PAYMENT_STATUSES = Object.freeze([
+  "UNPAID",
+  "PAID",
+  "PARTIALLY_REFUNDED",
+  "REFUNDED",
+]);
+
+export const COMPLAINT_CATEGORIES = Object.freeze([
+  "PRODUCT_QUALITY",
+  "DELIVERY",
+  "BILLING",
+  "ACCOUNT",
+  "OTHER",
+]);
+
+export const COMPLAINT_SEVERITIES = Object.freeze([
+  "LOW",
+  "MEDIUM",
+  "HIGH",
+  "CRITICAL",
+]);
+
+export const COMPLAINT_STATUSES = Object.freeze([
+  "OPEN",
+  "IN_PROGRESS",
+  "RESOLVED",
+  "CLOSED",
+]);
+
+export const INVOICE_DOCUMENT_STATUSES = Object.freeze([
+  "UPLOADED",
+  "PARSING_FAILED",
+]);
+
+export const INVOICE_VALIDATION_STATUSES = Object.freeze([
+  "PENDING",
+  "EXTRACTED",
+  "NEEDS_CLARIFICATION",
+  "NEEDS_REVIEW",
+]);
+
+export const INVOICE_OCR_STATUSES = Object.freeze([
+  "NOT_REQUIRED",
+  "PENDING_NOT_IMPLEMENTED",
+  "REQUIRED_NOT_IMPLEMENTED",
+  "NOT_EVALUATED",
+]);
+
+export const INVOICE_PARSER_STATUSES = Object.freeze([
+  "TEXT_EXTRACTED",
+  "NO_TEXT",
+  "PARSING_FAILED",
+  "NOT_APPLICABLE",
+]);
+
+export const REFUND_REQUEST_STATUSES = Object.freeze([
+  "PENDING",
+  "NEEDS_REVIEW",
+  "APPROVED",
+  "REJECTED",
+  "PROCESSING",
+  "COMPLETED",
+  "FAILED",
+]);
+
+export const REFUND_EXECUTION_STATUSES = Object.freeze([
+  "NOT_STARTED",
+  "PROCESSING",
+  "COMPLETED",
+  "FAILED",
+]);
+
+export const REFUND_REVIEW_STATUSES = Object.freeze([
+  "NOT_REQUIRED",
+  "PENDING",
+  "APPROVED",
+  "REJECTED",
+]);
+
+export const REFUND_REASON_CODES = Object.freeze([
+  "ORDER_UNPAID",
+  "PAYMENT_STATE_INCONSISTENT",
+  "NO_REMAINING_BALANCE",
+  "AMOUNT_EXCEEDS_REMAINING",
+  "REFUND_TOTAL_INCONSISTENT",
+  "ACTIVE_REFUND_REQUEST_EXISTS",
+  "ORDER_STATUS_REQUIRES_REVIEW",
+  "REFUND_WINDOW_POLICY_UNCONFIGURED",
+  "ADMIN_REJECTED",
+]);

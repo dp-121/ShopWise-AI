@@ -1,0 +1,32 @@
+{
+  "name": "@shopwise-ai/backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "create:privileged-user": "node scripts/createPrivilegedUser.js",
+    "check:phase7": "node --check src/services/ai/invoiceExtraction.service.js && node --check src/prompts/invoiceExtraction.prompt.js && node --check tests/invoiceIntelligence.test.js",
+    "check:phase8": "node --check src/models/RefundRequest.js && node --check src/models/Refund.js && node --check src/validators/refund.schemas.js && node --check src/services/refund/refund.service.js && node --check src/controllers/refund.controller.js && node --check src/routes/refund.routes.js && node --check tests/refunds.test.js",
+    "check:phase9": "node --check src/app.js && node --check src/models/AIWorkflow.js && node --check src/models/UsageLog.js && node --check src/models/BudgetReservation.js && node --check src/models/AuditLog.js && node --check src/validators/ai.schemas.js && node --check src/validators/audit.schemas.js && node --check src/services/ai/aiGateway.service.js && node --check src/services/ai/budget.service.js && node --check src/services/ai/routeConfig.service.js && node --check src/services/ai/aiOperations.service.js && node --check src/services/audit.service.js && node --check src/services/auditOperations.service.js && node --check src/controllers/aiOperations.controller.js && node --check src/controllers/auditOperations.controller.js && node --check src/routes/ai.routes.js && node --check src/routes/audit.routes.js && node --check tests/aiOperations.test.js",
+    "check:phase10": "node --check src/middleware/rateLimit.js && node --check src/middleware/errorHandler.js && node --check src/middleware/invoiceUpload.js && node --check src/routes/auth.routes.js && node --check src/routes/complaint.routes.js && node --check src/routes/invoice.routes.js && node --check src/services/invoice/storage.service.js && node --check tests/auth.test.js && node --check tests/aiGateway.test.js && node --check tests/rateLimit.test.js",
+    "check": "node --check src/server.js && node --check src/app.js && node --check src/config/env.js && node --check src/config/database.js && node --check src/constants/businessEnums.js && node --check src/controllers/health.controller.js && node --check src/controllers/auth.controller.js && node --check src/controllers/product.controller.js && node --check src/controllers/user.controller.js && node --check src/controllers/order.controller.js && node --check src/controllers/complaint.controller.js && node --check src/controllers/dashboard.controller.js && node --check src/controllers/invoice.controller.js && node --check src/controllers/aiOperations.controller.js && node --check src/routes/health.routes.js && node --check src/routes/auth.routes.js && node --check src/routes/product.routes.js && node --check src/routes/user.routes.js && node --check src/routes/order.routes.js && node --check src/routes/complaint.routes.js && node --check src/routes/dashboard.routes.js && node --check src/routes/invoice.routes.js && node --check src/routes/ai.routes.js && node --check src/middleware/requestId.js && node --check src/middleware/notFound.js && node --check src/middleware/errorHandler.js && node --check src/middleware/authenticate.js && node --check src/middleware/authorizeRoles.js && node --check src/middleware/validateBody.js && node --check src/middleware/validateParams.js && node --check src/middleware/validateQuery.js && node --check src/middleware/invoiceUpload.js && node --check src/models/User.js && node --check src/models/Product.js && node --check src/models/Order.js && node --check src/models/Complaint.js && node --check src/models/Invoice.js && node --check src/models/AuditLog.js && node --check src/models/AIWorkflow.js && node --check src/models/UsageLog.js && node --check src/models/BudgetPeriod.js && node --check src/models/BudgetReservation.js && node --check src/models/AIModelRoute.js && node --check src/services/auth.service.js && node --check src/services/product.service.js && node --check src/services/user.service.js && node --check src/services/order.service.js && node --check src/services/complaint.service.js && node --check src/services/dashboard.service.js && node --check src/services/audit.service.js && node --check src/services/ai/providers.js && node --check src/services/ai/routeConfig.service.js && node --check src/services/ai/structuredOutput.service.js && node --check src/services/ai/budget.service.js && node --check src/services/ai/aiGateway.service.js && node --check src/services/ai/aiOperations.service.js && node --check src/services/ai/complaintClassification.service.js && node --check src/services/invoice/fileTypes.js && node --check src/services/invoice/storage.service.js && node --check src/services/invoice/documentParser.service.js && node --check src/services/invoice/invoice.service.js && node --check src/utils/httpError.js && node --check src/utils/jwt.js && node --check src/utils/mongoTransactions.js && node --check src/validators/auth.schemas.js && node --check src/validators/common.schemas.js && node --check src/validators/product.schemas.js && node --check src/validators/user.schemas.js && node --check src/validators/order.schemas.js && node --check src/validators/complaint.schemas.js && node --check src/validators/invoice.schemas.js && node --check src/validators/ai.schemas.js && node --check src/prompts/gatewaySmokeTest.prompt.js && node --check src/prompts/complaintClassification.prompt.js && node --check scripts/createPrivilegedUser.js && node --check scripts/aiSmokeTest.js && node --check tests/auth.test.js && node --check tests/aiGateway.test.js && node --check tests/complaintAi.test.js && node --check tests/serverLifecycle.test.js",
+    "test": "node --test --test-concurrency=1",
+    "test:ai": "node --test --test-concurrency=1 tests/aiGateway.test.js",
+    "ai:smoke-test": "node scripts/aiSmokeTest.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.18.0",
+    "morgan": "^1.10.1",
+    "multer": "^2.5.0",
+    "pdf-parse": "^2.4.5",
+    "zod": "^4.6.7"
+  }
+}

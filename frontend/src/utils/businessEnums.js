@@ -1,0 +1,20 @@
+export const ORDER_STATUSES = [
+  "PENDING",
+  "CONFIRMED",
+  "PROCESSING",
+  "SHIPPED",
+  "DELIVERED",
+  "CANCELLED",
+];
+
+export const COMPLAINT_CATEGORIES = [
+  "PRODUCT_QUALITY",
+  "DELIVERY",
+  "BILLING",
+  "ACCOUNT",
+  "OTHER",
+];
+
+export const COMPLAINT_SEVERITIES = ["LOW", "MEDIUM", "HIGH", "CRITICAL"];
+
+export const COMPLAINT_STATUSES = ["OPEN", "IN_PROGRESS", "RESOLVED", "CLOSED"];
